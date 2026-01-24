@@ -7,7 +7,7 @@ Rosen Center for Advanced Computing, Purdue University
 
 ## 🚀 About Me
 
-As the Principal AI Scientist at Purdue's Rosen Center for Advanced Computing, I’m devoted to advancing research through High-Performance Computing (HPC), Artificial Intelligence (AI), and Research Software Engineering (RSE). Whether architecting solutions for cutting-edge science or building tools to empower researchers, I’m passionate about transforming ideas into reality.
+I’m devoted to advancing science through High-Performance Computing (HPC), Artificial Intelligence (AI), and Research Software Engineering (RSE). Whether architecting solutions for cutting-edge science or building tools to empower researchers, I’m passionate about transforming ideas into reality.
 
 A lifelong maker, builder, and tinkerer, I believe in writing code to solve real-world problems.
 
