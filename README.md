@@ -2,7 +2,7 @@
 
 Principal AI Scientist · Rosen Center for Advanced Computing, Purdue University
 
-I'm an astronomer who learned to love software and supercomputing.
+I'm an astrophysicist who learned to love software and supercomputing.
 Today I work at the intersection of high-performance computing,
 artificial intelligence, and research software engineering,
 where I'm building tools and control systems
