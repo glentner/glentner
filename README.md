@@ -1,61 +1,44 @@
-# Hi, I'm Geoffrey Lentner 👋
+# Geoffrey Lentner
 
-**Principal AI Scientist**  
-Rosen Center for Advanced Computing, Purdue University
+Principal AI Scientist · Rosen Center for Advanced Computing, Purdue University
 
----
+I'm an astronomer who learned to love software and supercomputing.
+Today I work at the intersection of high-performance computing,
+artificial intelligence, and research software engineering,
+where I'm building tools and control systems
+to drive autonomous science in the agentic era.
 
-## 🚀 About Me
+In a world where agents do the heavy lifting on frontier supercomputers,
+how do we know they are doing what we intend,
+and doing it safely?
+By engineering well and measuring what matters.
 
-I’m devoted to advancing science through High-Performance Computing (HPC), Artificial Intelligence (AI), and Research Software Engineering (RSE). Whether architecting solutions for cutting-edge science or building tools to empower researchers, I’m passionate about transforming ideas into reality.
+## Agents on research infrastructure
 
-A lifelong maker, builder, and tinkerer, I believe in writing code to solve real-world problems.
+- [cluster-mcp](https://github.com/PurdueRCAC/cluster-mcp) · MCP server that connects agents to HPC clusters: Slurm, storage, files
+- [globus-mcp](https://github.com/PurdueRCAC/globus-mcp) · MCP server for Globus endpoints and transfers
+- [rcac-docs-mcp](https://github.com/PurdueRCAC/rcac-docs-mcp) · full-text search over RCAC's documentation for agents, served at docs.rcac.purdue.edu/mcp
+- [uv-manager](https://github.com/PurdueRCAC/uv-manager) · safe, architecture-aware Python environments on heterogeneous HPC clusters
 
----
+## Distributed computing
 
-## 🛠️ Expertise
+- [HyperShell](https://github.com/hypershell/hypershell) · high-throughput computing over a distributed, asynchronous queue
 
-- **High-Performance Computing (HPC)**
-- **Artificial Intelligence (AI)**
-- **Research Software Engineering (RSE)**
+## Science
 
----
+- [REFITT](https://github.com/refitt/refitt) · real-time recommender for supernova follow-up in the LSST era (ApJ 897, ApJ 945)
 
-## 🌟 Featured Projects
+## Tools
 
-- [HyperShell](https://github.com/hypershell/hypershell) — Hyper-scale, hyper-modern distributed shell processing for researchers
-- [REFITT](https://github.com/refitt/refitt) — Recommender Engine for Intelligent Transient Tracking (citizen science for supernovae)
-- [CmdKit](https://github.com/glentner/cmdkit) — Command-line application toolkit for Python
+[CmdKit](https://github.com/glentner/CmdKit) · [progressbar](https://github.com/glentner/progressbar) · [plot-cli](https://github.com/glentner/plot-cli) · [streamkit](https://github.com/glentner/streamkit) · [resource-monitor](https://github.com/glentner/resource-monitor)
 
----
+## Recent papers and posters
 
-## 📚 Selected Repositories
+- *uv-manager: A Transparent Wrapper for Safe, Architecture-Aware Python Environments on Heterogeneous HPC Clusters*, HUST'26 at SC26 (proceedings pending)
+- *Building a Self-Improving Agentic Harness for RSE Projects*, US-RSE'26 · [doi:10.5281/zenodo.23162368](https://doi.org/10.5281/zenodo.23162368)
+- *Hello Computer: HPC in the Agentic Era*, PEARC'26 · [doi:10.1145/3785462.3815825](https://doi.org/10.1145/3785462.3815825)
+- *HyperShell v2*, PEARC'22, Best Poster · [doi:10.1145/3491418.3535138](https://doi.org/10.1145/3491418.3535138)
 
-- [HyperShell](https://github.com/hypershell/hypershell) — Hyper-scale, hyper-modern distributed shell processing for researchers
-- [REFITT](https://github.com/refitt/refitt) — Recommender Engine for Intelligent Transient Tracking (citizen science for supernovae)
-- [CmdKit](https://github.com/glentner/cmdkit) — Command-line application toolkit for Python
-- [progressbar](https://github.com/glentner/progressbar) — Command-line progressbar
-- [plot-cli](https://github.com/glentner/plot-cli) — Command-line plotting utility
-- [streamkit](https://github.com/glentner/streamkit) — Simple pub/sub for Python
-- [resource-monitor](https://github.com/glentner/resource-monitor) — Simple resource monitoring for HPC users
-- [mpsearch](https://github.com/glentner/mpsearch) — Mersenne Prime search utility (in development)
+[LinkedIn](https://linkedin.com/in/glentner) · [X](https://twitter.com/GeoffreyLentner)
 
----
-
-## 🎲 Fun Facts
-
-- Outside of coding, I like movies and games — proud nerd at heart! 🎬🎮
-- Bourbon collector, connoisseur. 🥃
-- Wizard. 🧙‍♂️
-
----
-
-## 🌐 Connect With Me
-
-- [Twitter: GeoffreyLentner](https://twitter.com/GeoffreyLentner)
-- [LinkedIn: glentner](https://linkedin.com/in/glentner)
-- [GitHub: glentner](https://github.com/glentner)
-
----
-
-_“Maximum effort.”_
+_“Maximum effort.”_ 🧙‍♂️
